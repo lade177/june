@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#111;
+    font-family:Arial,sans-serif;
+}
+
+.player{
+    background:#1f1f1f;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.player h2{
+    color:white;
+    margin-bottom:30px;
+}
+
+.waveform{
+    height: 120px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.bar{
+    width:12px;
+    background:white;
+    border-radius:20px;
+}
+
+/* Different heights */
+
+.h1{height:25px;}
+.h2{height:80px;}
+.h3{height:70px;}
+.h4{height:95px;}
+.h5{height:120px;}
+.h6{height:90px;}
+.h7{height:60px;}

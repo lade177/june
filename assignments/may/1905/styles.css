@@ -1,0 +1,155 @@
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: #fff5f8;
+
+}
+
+
+h1{
+    margin-bottom: 5px; 
+    font-family:  sans-serif;   
+}
+
+.pi{
+    width: 100%; 
+    text-align: center;
+    margin-top: 60px;
+}
+
+#pi{
+     color: #777;
+}
+
+ul {
+    background-color: deeppink;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    font-family: georgia;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+ul li{
+    float: left;
+    width: 15%;
+    
+}
+
+ul li a{
+    display: block;
+    color: white;
+    text-align: center; 
+    height: 32px;
+    padding: 20px 0px;
+    text-decoration: none;
+    transition: .3s;
+    font-weight: 500;
+    width: 100%;
+    
+}
+
+ul li a:hover {
+    background-color: rgb(229, 22, 133);
+    width: 100%;
+    
+}
+
+ul li a.active{
+    background-color: #fff5f8;
+    color: deeppink;
+    border-radius: 8px 8px 0px 0px ;
+    height: 26px;
+    margin-top: 6px;
+    margin: 6px 20px 0px;
+    width: 100%;
+}
+
+
+.pform{
+    width: 100%;
+    justify-content: center;
+   display: flex;
+    padding-top: 60px;
+    
+}
+form {
+    width: 45%;
+    background-color: #fff;
+    text-align: left;
+    padding: 70px 50px 50px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    
+}
+
+label{
+   display: block;
+    
+}
+
+input[type=text], select, textarea{
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=tel]{
+    width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+input[type=email]{
+    width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+select{
+    width: 40%;
+    
+
+}
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+
+.sel{
+    width: 100%;
+}
+
+@media screen and (max-width: 1320px){
+    ul li a{
+        font-size: small;
+        
+    }
+}   

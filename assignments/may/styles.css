@@ -1,0 +1,315 @@
+body {
+    display: block;
+    background-color: white;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    background: lightyellow url("images.jpg") right top/65% repeat-x;
+}
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul{
+    list-style-type: none;
+    min-height: 70px;
+    background-color: rgb(0, 56, 0);
+    display: flex;
+    justify-content: flex-end;
+    opacity: 0.96;
+    flex-wrap: wrap;
+}
+
+ul li{
+     width: auto;
+     font-family: sans-serif;
+}
+
+ul li a{
+    text-decoration: none;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    margin-top: 17px;
+    font-size: 17px;
+}
+
+.btn{
+    border-radius: 30px;
+    display: block;
+    background-color: orange;
+    padding: 8px;
+    height: 50px;
+    margin: 8px 30px;
+    color: black;
+    border: none;
+    width: fit-content;
+    min-width: 120px;
+}
+
+ul .btn{
+    height: 35px;
+    margin: 20px 30px;
+}
+
+.container{
+    background-color: lightyellow;
+    padding: 80px 30px 30px;
+    display: flex;
+
+}
+
+.main {
+    background-color: wheat;
+    width: 50%;
+    padding: 40px;
+    margin: 0 20px 0 80px;
+}
+
+.sidepart{
+    height: 100%;
+    width: 27%;
+    font-family: times;
+    background-color: rgb(0, 56, 0);
+    padding: 40px 40px 0px;
+    margin: 0 0px 0 40px;
+    position: sticky;
+    top: 10px;
+    border-radius: 25px;
+    color: white;
+}
+
+.sidepart pre{
+    color: white;
+}
+
+.carder{
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0px;
+    margin-top: 0;
+}
+
+.card1{
+    width: 100%;
+    max-width: 500px;
+    margin: 0 0 0 40px;
+    padding: 50px 40px 30px;
+    min-height: 600px;
+    background-color: wheat;
+    text-align: left;
+    opacity: 0.95;
+}
+
+.card1 .btn{
+    width: 45%;
+    display: inline;
+    margin: 0px;
+}
+
+.card1 #bt1{
+    background-color: rgb(0, 56, 0);
+    color: white;
+}
+
+.card1 a #bt2{
+    border: 2px solid rgb(0, 56, 0);
+    background-color: wheat;
+    margin-left: 20px;
+}
+
+.card1 p,
+.card1 h3{
+    padding: 0;
+    margin-bottom: 0px;
+}
+
+.card1 h3{
+    padding: 0;
+    margin-bottom: 40px;
+    font: bold 18px/20px cursive;
+    color: rgb(44, 10, 10);
+    opacity: 0.75;
+}
+
+h1{
+    color: rgb(0, 60, 0);
+    display: block;
+    margin: 30px 0px;
+    font: bold 180px Brush Script MT;
+    line-height: 0.8;
+}
+
+p,
+pre{
+    font-size: 20px;
+    color: rgb(63, 33, 33);
+    font-family: cursive;
+    white-space: pre-wrap;
+}
+
+#serving{
+    margin: 0px;
+    font-size: 15px;
+}
+
+h2{
+    display: inline-block;
+    margin: 0px 20px;
+    font-size: 40px;
+    font-family: gothic;
+    border-bottom: 2px solid orange;
+}
+
+img{
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+    padding: 50px 0px;
+}
+
+iframe{
+    width: 100%;
+    height: 500px;
+    margin: 50px 0px;
+}
+
+/*
+   TABLET VIEW*/
+
+@media screen and (max-width: 1024px){
+    body {
+        background: lightyellow url("images.jpg") right top/90% repeat-x;
+       
+    }
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .carder{
+        
+    }
+    .card1{
+
+    }
+    .main{
+        width: 90%;
+        margin: 0;
+    }
+
+    .sidepart{
+        width: 90%;
+        margin: 30px 0;
+        position: static;
+    }
+
+    h1{
+        font-size: 120px;
+        text-align: center;
+    }
+}
+
+/*-------Phones--------*/
+
+@media screen and (max-width: 768px){
+
+    ul{
+        justify-content: center;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    ul li a{
+        margin-top: 0;
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    ul .btn{
+        margin: 10px;
+    }
+
+    .container{
+        flex-direction: column;
+        padding: 30px 15px;
+        position: static;
+    }
+
+    .main{
+        width: 100%;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .sidepart{
+        width: 100%;
+        margin: 20px 0;
+        padding: 20px;
+        position: static;
+    }
+
+    h1{
+        font-size: 70px;
+        text-align: center;
+        line-height: 1;
+    }
+
+    h2{
+        font-size: 28px;
+    }
+
+    p,
+    pre{
+        font-size: 16px;
+    }
+
+    iframe{
+        height: 300px;
+    }
+
+    .card1{
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 0;
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .card1 .btn{
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgb(0, 56, 0);
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    text-align: center;
+   
+}
+
+.back-to-top:hover{
+    background-color: orange;
+    color: black;
+    transition: 0.3s;
+}
