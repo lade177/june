@@ -1,33 +1,26 @@
-*{
+body{
     font-family: roboto, Arial, helvetica, sans-serif;
     background-color: rgb(13, 13, 13);
-    box-sizing: border-box;
-}
-
-body{
     margin: 0; 
     width: 100%;
-    padding: 30px 0px;
+    padding: 10px 0px;
 
 }
 
 input{
-    width: 60%;
+    width: 40%;
     border: none;
     height: 40px;
-    border: solid 1px grey;
-    border-radius: 15px  0 0px 15px;
+    border: solid 0.1px grey;
+    border-radius: 20px  0 0px 20px;
     padding: 0 20px;
-    margin-left: 10rem;
+    margin-left: 17rem;
 }
 
 input:hover{
     color: white;
 }
 
-input:selection{
-    border: solid 2px blue;
-}
 form{
     display: flex;
     flex-grow: 1; 
@@ -37,36 +30,70 @@ form{
     width: 60px;
     height: 40px;
     border: none;
-    border-radius: 0 15px 15px 0;
-    background-color: #3a3a3a;
+    border-radius: 0 20px 20px 0;
+    background-color: #222222;
     border: solid 1px grey;
     
 }
 
 .topnav{
     display: flex;
-
+    top: 0;
+    z-index: 1000;
+    padding-top: 10px;
+    width: 100%;
+    position: fixed;
+    background-color: #0d0d0d;
 }
 .icons{
   
 
 }
-.topnav img{
+#create{
+    height: 35px;
+    width: 6rem;
+    background-color: #222222;
+    color: white;
+    font-size: medium;
+    border-radius: 35px;
+    border: none;
+   
+}
+
+.bell{
+    display: flex;
+}
+
+#profilepic, #bell{
     width: 30px;
+    height: 30px;
+    margin: 0 20px;
+    border-radius: 50%;
+}
+.topnav img{
+    width: 20px;
+    height: auto;
     
 }
 #yp{
-    width: 150px;
+    width: 110px;
+    margin-left: 2rem;
+    filter: invert(0.05);
+
+}
+.bold{
+    font-size: 16px;
+    font-weight: 500;
+    padding:0;
+    margin: 0;
 }
 
 
 .cntr{
-    margin-top: 30px;
     width: 100%;
-    
-}
-.topnav, .bottomnav{
-    width: 82%;
+    display: grid;
+    grid-template-columns: 14rem 83%;
+    overflow: hidden;
 }
 
 ul{
@@ -81,98 +108,170 @@ ul{
 
 ul li{
     display: block;
-    width: 25%;
     height: 30px;
     
 }
+.bottomnav{
+    width: 100%;
+    height: 40px;
+    padding: 15px 0;
+    margin: 0;
+    position: fixed;
+    top: 55px;
+    background-color: #0d0d0d;
+    z-index: 999;
+    overflow-x: initial;
+}
 
-.bottomnav li a, ul li a{
+.bottomnav li{
+    background-color: inherit;
+    display: flex;
+    
+}
+
+.bottomnav li a{
     text-decoration: none;
     color: white;
     background-color: #2c2c2c;
     display: block;
-    padding: 3px;
-    height: 28px;
+    height: 30px;
     box-sizing: border-box;
-    border-radius: 9px;
+    border-radius: 8px;
     display: flex;
     justify-content: center;
     align-items: center;
     font: bold;
+    white-space: nowrap;
+    word-wrap: none;
+    font-size: 12px;
+    font-weight: 550;
+    padding: 11px;
+}
+nav{
+    width: 13%;
+    margin-top: 70px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+     
 }
 
+nav:hover{
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #3c3c3c #0d0d0d;
+}
+
+nav ul li a img{
+    border-radius: 50%;
+    margin: 0 15px 0 10px;
+}
 nav ul{
     color: white;
-    width: 15%;
+    width: 100%;
     display: flex;
     flex-direction: column;
-    float: left;
     padding: 0;
-    position: static;
     top: 4;
-    margin: 0 0px 0 0 ;
+    margin: 0;
     background-color: inherit;
-}
-
-hr{
-    color: dimgrey;
-    width: 85%;
-    margin-left: 0;
-    
 }
 
 nav ul li{
     width: 100%;
+    padding: 5px 10px;
+   
 }
+
+
 nav ul li a{
+    text-decoration: none;
     display: block;
+    display: flex;
+    height: 22px;
     background-color: inherit;
     width: 100%;
-    justify-content: left;
-    margin: 0 0 0 20px;
-    font-size: 14px;
+    font-size: 12px;
     padding: 8px;
+    color: white;
     
 }
 nav ul li a:hover, nav ul li a:active{
+    display: block;
+    display: flex;
+    width: 100%;
+    font-size: 12px;
     background-color: #444444;
+    height: 22px;
     border-radius: 6px;
     transition: .3s;
     padding: 8px;
-    box-sizing: border-box;
+   
+}
+
+
+
+hr{
+    color: dimgrey;
+    width: 85%;
+    border: none;
+    height: 1px;
+    background-color: #2c2c2c;
+    margin: 0px auto;
+    width: 90%;
+    
 }
 
 .videos{
-    width: 83%;
-    float: right;
     margin: 0;
+    margin: 4rem 13.5rem;
+
+
 }
 
 .video-section{
+  
+    height: auto;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 3rem 1rem;
+    grid-template-columns: repeat(3, minmax(27rem, 1fr));
+    gap: 1rem 0.1rem;
     padding: 4px;
-    margin: 40px 1.5rem;
+    margin-top: 50px ;
   
 }
 
 .videocontainer{
+    min-height: 15rem;
     display: flex;
     flex-direction: column;
+    border-radius: 15px;
+    padding: 6px;
+    transition: background-color 0.3s ease;
 }
-
+.videocontainer:hover{
+    background-color: rgba(255, 32, 28, 0.17);
+    transform: rotate(90deg);
+    transition: ease-out;
+    transition: 0.8s;
+    
+    
+}
 
 .small-video{
     background-color: #aaa;
-    border-radius: 8px;
+    width: 100%;
+    border-radius: 10px;
+
 }
 
 .thumbnail{
     position: relative;
     display: flex;
+    width: 100%;
+    border-radius: 10px;
    min-height: 250px;
    min-height: 150px;
+   background-color: DIMGREY;
 }
 
 
@@ -180,6 +279,7 @@ nav ul li a:hover, nav ul li a:active{
 .bottompart{
     display: flex;
     align-items: flex-start;
+    border-radius: 0px 0px 15px 15px;
 
 }
 
@@ -190,7 +290,7 @@ nav ul li a:hover, nav ul li a:active{
     flex-direction: column;
     gap: 15px;
     font-size: 14px;
-   
+   padding-bottom: 20px;
 }
 
 .channel-icons{
@@ -219,3 +319,47 @@ pre{
 }
 
 
+.videocontainer{
+    transition: transform .2s ease;
+}
+
+.videocontainer:hover{
+    transform: translateY(-2px);
+}
+
+.bottomnav li a:hover{
+    background-color: #4a4a4a;
+}
+
+input{
+    background-color: #121212;
+    color: white;
+}
+
+input::placeholder{
+    color: #999;
+}
+
+input:focus{
+    outline: none;
+    border: 1px solid #3ea6ff;
+}
+
+nav ul li a{
+    transition: .2s ease;
+}
+
+nav ul li a:hover{
+    background-color: #272727;
+}
+
+@media screen and (max-width: 768px){
+    .videos{
+
+    }
+
+    .video-section{
+        display: flex;
+        flex-direction: column;
+    }
+}
